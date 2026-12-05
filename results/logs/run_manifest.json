@@ -1,0 +1,22 @@
+{
+  "dataset": "Mohler ASAG",
+  "dataset_split": "raw/open_ended",
+  "n_open_ended_responses": 2273,
+  "n_public_question_ids": 81,
+  "paper_reported_questions": 80,
+  "primary_k": 15,
+  "primary_sigma": 0.046,
+  "models": [
+    "sentence-transformers/all-MiniLM-L6-v2",
+    "BAAI/bge-m3",
+    "mixedbread-ai/mxbai-embed-large-v1"
+  ],
+  "seeds": [
+    42,
+    7,
+    21,
+    123,
+    2026
+  ],
+  "note": "Os CSVs completos adicionais são regenerados automaticamente ao executar o notebook."
+}

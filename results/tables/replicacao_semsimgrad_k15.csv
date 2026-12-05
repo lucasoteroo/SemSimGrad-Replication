@@ -1,0 +1,7 @@
+model,sampling,rep_corr,rep_rmse_micro,rep_rmse_macro,n_test,n_questions,paper_similarity_corr,paper_semsim_corr,paper_rmse
+all-MiniLM-L6-v2,round,0.597756,0.865152,0.782665,1058,81,0.482,,
+all-MiniLM-L6-v2,floor,0.614382,0.836661,0.755085,1058,81,0.482,,
+bge-m3,round,0.586884,0.878528,0.7916,1058,81,0.517,,
+bge-m3,floor,0.587876,0.835376,0.750779,1058,81,0.517,,
+mxbai-embed-large,round,0.634235,0.81813,0.741593,1058,81,0.523,0.623,0.726
+mxbai-embed-large,floor,0.640466,0.790967,0.703802,1058,81,0.523,0.623,0.726

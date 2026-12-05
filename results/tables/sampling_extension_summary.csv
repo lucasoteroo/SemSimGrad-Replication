@@ -1,0 +1,10 @@
+model,strategy,n_runs,micro_rmse_mean,micro_rmse_std,macro_rmse_mean,macro_rmse_std,corr_mean,corr_std
+all-MiniLM-L6-v2,quantile_similarity,1,0.805416,0.0,0.709232,0.0,0.62566,0.0
+all-MiniLM-L6-v2,random,5,0.879545,0.067051,0.794544,0.05777,0.59871,0.027061
+all-MiniLM-L6-v2,uniform_index,1,0.865152,0.0,0.782665,0.0,0.597756,0.0
+bge-m3,quantile_similarity,1,0.830381,0.0,0.722398,0.0,0.621237,0.0
+bge-m3,random,5,0.883782,0.045079,0.801157,0.040676,0.589672,0.012847
+bge-m3,uniform_index,1,0.879059,0.0,0.792033,0.0,0.586914,0.0
+mxbai-embed-large,quantile_similarity,1,0.800935,0.0,0.690247,0.0,0.599123,0.0
+mxbai-embed-large,random,5,0.849038,0.059892,0.766345,0.063658,0.625785,0.012977
+mxbai-embed-large,uniform_index,1,0.816016,0.0,0.741108,0.0,0.634785,0.0

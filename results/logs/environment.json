@@ -1,0 +1,28 @@
+{
+  "execution_platform": "Google Colab",
+  "operating_system": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "python": "3.13.16",
+  "gpu": "NVIDIA Tesla T4",
+  "gpu_memory_gb": 15,
+  "cuda": "13.0",
+  "seeds": [
+    42,
+    7,
+    21,
+    123,
+    2026
+  ],
+  "packages": {
+    "torch": "2.14.1+cu130",
+    "transformers": "5.22.1",
+    "sentence-transformers": "5.7.0",
+    "scikit-learn": "1.6.1",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "scipy": "1.16.3",
+    "datasets": "4.8.5",
+    "matplotlib": "3.10.0",
+    "openai": "2.54.0"
+  },
+  "embedding_runtime_seconds_approx": 105
+}
